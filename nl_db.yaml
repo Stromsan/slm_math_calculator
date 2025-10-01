@@ -1,0 +1,413 @@
+intents:
+ 
+ 
+  # # ========= FLÄCHEN =========
+  # - name: flaeche_kreis
+  #   priority: 15
+  #   # nur form-spezifisch!
+  #   keywords_any: [kreis, radius, rund]
+  #   symbol: "A"
+  #   display: "A = π · r²"
+  #   latex: "A = \\pi r^2"
+  #   examples: ["Fläche eines Kreises", "Kreisfläche"]
+
+  # - name: flaeche_rechteck
+  #   priority: 10
+  #   keywords_any: [rechteck, rechteckig, laenge, länge, breite]
+  #   symbol: "A"
+  #   display: "A = a · b"
+  #   latex: "A = a \\times b"
+  #   examples: ["Fläche eines Rechtecks", "Länge mal Breite"]
+
+  # - name: flaeche_quadrat
+  #   priority: 12
+  #   keywords_any: [quadrat, seitenlaenge, seitenlänge, a]
+  #   symbol: "A"
+  #   display: "A = a²"
+  #   latex: "A = a^2"
+  #   examples: ["Fläche eines Quadrats"]
+
+  # - name: flaeche_dreieck
+  #   priority: 16
+  #   keywords_any: [dreieck, dreiecks, grundlinie, grundseite, hoehe, höhe]
+  #   symbol: "A"
+  #   display: "A = 1/2 · g · h"
+  #   latex: "A = \\tfrac{1}{2} g h"
+  #   examples: ["Fläche eines Dreiecks", "Dreiecksfläche"]
+
+  # - name: flaeche_trapez
+  #   priority: 14
+  #   keywords_any: [trapez, parallele seiten, höhe, hoehe]
+  #   symbol: "A"
+  #   display: "A = (a + c)/2 · h"
+  #   latex: "A = \\frac{a+c}{2} \\cdot h"
+  #   examples: ["Fläche eines Trapezes"]
+
+  # - name: flaeche_parallelogramm
+  #   priority: 14
+  #   keywords_any: [parallelogramm, hoehe, höhe, grundseite]
+  #   symbol: "A"
+  #   display: "A = a · h"
+  #   latex: "A = a \\cdot h"
+  #   examples: ["Fläche Parallelogramm"]
+
+  # - name: flaeche_ellipse
+  #   priority: 13
+  #   keywords_any: [ellipse, halbachsen, halbachse, a, b]
+  #   symbol: "A"
+  #   display: "A = π · a · b"
+  #   latex: "A = \\pi a b"
+  #   examples: ["Fläche einer Ellipse"]
+
+  # # ========= UMFANG/LÄNGEN =========
+  # - name: umfang_kreis
+  #   priority: 15
+  #   keywords_any: [kreis, radius, durchmesser, umfang, rand]
+  #   symbol: "U"
+  #   display: "U = 2 · π · r"
+  #   latex: "U = 2\\pi r"
+  #   examples: ["Umfang eines Kreises"]
+
+  # - name: umfang_rechteck
+  #   priority: 12
+  #   keywords_any: [rechteck, rechteckig, a, b, umfang]
+  #   symbol: "U"
+  #   display: "U = 2 · (a + b)"
+  #   latex: "U = 2\\,(a+b)"
+  #   examples: ["Umfang Rechteck"]
+
+  # - name: umfang_quadrat
+  #   priority: 12
+  #   keywords_any: [quadrat, a, seitenlaenge, seitenlänge, umfang]
+  #   symbol: "U"
+  #   display: "U = 4 · a"
+  #   latex: "U = 4a"
+  #   examples: ["Umfang Quadrat"]
+
+  # # ========= PYTHAGORAS =========
+  # - name: pythagoras_hypotenuse
+  #   priority: 15
+  #   keywords_any: [pythagoras, hypotenuse, rechtwinklig, rechtwinkliges dreieck]
+  #   symbol: "c"
+  #   display: "c = √(a² + b²)"
+  #   latex: "c = \\sqrt{a^2 + b^2}"
+  #   examples: ["Hypotenuse berechnen", "c aus a und b"]
+
+  # - name: pythagoras_seite
+  #   priority: 14
+  #   keywords_any: [pythagoras, kathete, seite, rechtwinklig]
+  #   symbol: "b"
+  #   display: "b = √(c² − a²)"
+  #   latex: "b = \\sqrt{c^2 - a^2}"
+  #   examples: ["Kathete berechnen", "b aus c und a"]
+
+  # # ========= VOLUMEN =========
+  # - name: volumen_wuerfel
+  #   priority: 13
+  #   keywords_any: [würfel, wuerfel, a]
+  #   symbol: "V"
+  #   display: "V = a³"
+  #   latex: "V = a^3"
+  #   examples: ["Volumen Würfel"]
+
+  # - name: volumen_quader
+  #   priority: 12
+  #   keywords_any: [quader, rechteckig, kiste, karton, box, behaelter, behaelterform]
+  #   symbol: "V"
+  #   display: "V = a · b · c"
+  #   latex: "V = a \\cdot b \\cdot c"
+  #   examples: ["Volumen Quader", "Inhalt einer Kiste"]
+
+  # - name: volumen_zylinder
+  #   priority: 12
+  #   keywords_any: [zylinder, dose, flasche, rohr]
+  #   symbol: "V"
+  #   display: "V = π · r² · h"
+  #   latex: "V = \\pi r^2 h"
+  #   examples: ["Inhalt einer Dose"]
+
+  # - name: volumen_kugel
+  #   priority: 11
+  #   keywords_any: [kugel, ball, sphäre, sphaere]
+  #   symbol: "V"
+  #   display: "V = 4/3 · π · r³"
+  #   latex: "V = \\tfrac{4}{3}\\pi r^3"
+  #   examples: ["Volumen Kugel"]
+
+  # - name: volumen_kegel
+  #   priority: 11
+  #   keywords_any: [kegel, trichter]
+  #   symbol: "V"
+  #   display: "V = 1/3 · π · r² · h"
+  #   latex: "V = \\tfrac{1}{3}\\pi r^2 h"
+  #   examples: ["Volumen Kegel"]
+
+
+# Geometrie
+- name: flaeche_rechteck
+  priority: 10
+  keywords_any: [flaeche, rechteck, laenge, breite]
+  symbol: "A"
+  display: "A = a · b"
+  latex: "A = a \\times b"
+  examples: ["Fläche eines Rechtecks"]
+
+- name: umfang_rechteck
+  priority: 10
+  keywords_any: [umfang, rechteck, laenge, breite]
+  symbol: "U"
+  display: "U = 2a + 2b"
+  latex: "U = 2a + 2b"
+  examples: ["Umfang eines Rechtecks"]
+
+- name: flaeche_quadrat
+  priority: 10
+  keywords_any: [flaeche, quadrat, seite]
+  symbol: "A"
+  display: "A = a^2"
+  latex: "A = a^2"
+  examples: ["Fläche eines Quadrats"]
+
+- name: umfang_quadrat
+  priority: 10
+  keywords_any: [umfang, quadrat, seite]
+  symbol: "U"
+  display: "U = 4a"
+  latex: "U = 4a"
+  examples: ["Umfang eines Quadrats"]
+
+- name: flaeche_dreieck
+  priority: 10
+  keywords_any: [flaeche, dreieck, grundseite, hoehe]
+  symbol: "A"
+  display: "A = 1/2 * g * h"
+  latex: "A = \\frac{1}{2} g h"
+  examples: ["Fläche eines Dreiecks"]
+
+- name: umfang_dreieck
+  priority: 10
+  keywords_any: [umfang, dreieck, seite]
+  symbol: "U"
+  display: "U = a + b + c"
+  latex: "U = a + b + c"
+  examples: ["Umfang eines Dreiecks"]
+
+- name: satz_des_pythagoras
+  priority: 10
+  keywords_any: [pythagoras, dreieck, rechtwinklig]
+  symbol: "c^2"
+  display: "a^2 + b^2 = c^2"
+  latex: "a^2 + b^2 = c^2"
+  examples: ["Satz des Pythagoras"]
+
+- name: flaeche_kreis
+  priority: 10
+  keywords_any: [flaeche, kreis, radius]
+  symbol: "A"
+  display: "A = πr^2"
+  latex: "A = \\pi r^2"
+  examples: ["Fläche eines Kreises"]
+
+- name: umfang_kreis
+  priority: 10
+  keywords_any: [umfang, kreis, radius]
+  symbol: "U"
+  display: "U = 2πr"
+  latex: "U = 2 \\pi r"
+  examples: ["Umfang eines Kreises"]
+
+- name: volumen_wuerfel
+  priority: 10
+  keywords_any: [volumen, wuerfel, seite]
+  symbol: "V"
+  display: "V = a^3"
+  latex: "V = a^3"
+  examples: ["Volumen eines Würfels"]
+
+- name: volumen_quader
+  priority: 10
+  keywords_any: [volumen, quader, laenge, breite, hoehe]
+  symbol: "V"
+  display: "V = a · b · h"
+  latex: "V = a \\times b \\times h"
+  examples: ["Volumen eines Quaders"]
+
+- name: volumen_zylinder
+  priority: 10
+  keywords_any: [volumen, zylinder, radius, hoehe]
+  symbol: "V"
+  display: "V = πr^2h"
+  latex: "V = \\pi r^2 h"
+  examples: ["Volumen eines Zylinders"]
+
+- name: volumen_kegel
+  priority: 10
+  keywords_any: [volumen, kegel, radius, hoehe]
+  symbol: "V"
+  display: "V = 1/3 * πr^2h"
+  latex: "V = \\frac{1}{3} \\pi r^2 h"
+  examples: ["Volumen eines Kegels"]
+
+- name: volumen_kugel
+  priority: 10
+  keywords_any: [volumen, kugel, radius]
+  symbol: "V"
+  display: "V = 4/3 * πr^3"
+  latex: "V = \\frac{4}{3} \\pi r^3"
+  examples: ["Volumen einer Kugel"]
+
+# Algebra
+- name: binomische_formel_1
+  priority: 10
+  keywords_any: [binomische, formel, plus]
+  symbol: "(a + b)^2"
+  display: "(a + b)^2 = a^2 + 2ab + b^2"
+  latex: "(a + b)^2 = a^2 + 2ab + b^2"
+  examples: ["Erste binomische Formel"]
+
+- name: binomische_formel_2
+  priority: 10
+  keywords_any: [binomische, formel, minus]
+  symbol: "(a - b)^2"
+  display: "(a - b)^2 = a^2 - 2ab + b^2"
+  latex: "(a - b)^2 = a^2 - 2ab + b^2"
+  examples: ["Zweite binomische Formel"]
+
+- name: binomische_formel_3
+  priority: 10
+  keywords_any: [binomische, formel, differenz]
+  symbol: "(a + b)(a - b)"
+  display: "(a + b)(a - b) = a^2 - b^2"
+  latex: "(a + b)(a - b) = a^2 - b^2"
+  examples: ["Dritte binomische Formel"]
+
+- name: quadratische_gleichung
+  priority: 10
+  keywords_any: [quadratisch, gleichung, mitternachtsformel]
+  symbol: "x"
+  display: "x = (-b ± √(b^2 - 4ac)) / 2a"
+  latex: "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}"
+  examples: ["Quadratische Gleichung"]
+
+- name: logarithmengesetze
+  priority: 8
+  keywords_any: [logarithmus, gesetze, log]
+  symbol: "log_b(x*y), log_b(x/y), log_b(x^n)"
+  display: "log_b(x*y) = log_b(x) + log_b(y), log_b(x/y) = log_b(x) - log_b(y), log_b(x^n) = n*log_b(x)"
+  latex: "\\log_b(x*y) = \\log_b(x) + \\log_b(y), \\log_b(x/y) = \\log_b(x) - \\log_b(y), \\log_b(x^n) = n*\\log_b(x)"
+  examples: ["Logarithmengesetze"]
+
+# Trigonometrie
+- name: sinus
+  priority: 10
+  keywords_any: [sinus, sin, winkel, dreieck]
+  symbol: "sin(α)"
+  display: "sin(α) = Gegenkathete / Hypotenuse"
+  latex: "\\sin(\\alpha) = \\frac{\\text{Gegenkathete}}{\\text{Hypotenuse}}"
+  examples: ["Sinus im Dreieck"]
+
+- name: cosinus
+  priority: 10
+  keywords_any: [cosinus, cos, winkel, dreieck]
+  symbol: "cos(α)"
+  display: "cos(α) = Ankathete / Hypotenuse"
+  latex: "\\cos(\\alpha) = \\frac{\\text{Ankathete}}{\\text{Hypotenuse}}"
+  examples: ["Cosinus im Dreieck"]
+
+- name: tangens
+  priority: 10
+  keywords_any: [tangens, tan, winkel, dreieck]
+  symbol: "tan(α)"
+  display: "tan(α) = Gegenkathete / Ankathete"
+  latex: "\\tan(\\alpha) = \\frac{\\text{Gegenkathete}}{\\text{Ankathete}}"
+  examples: ["Tangens im Dreieck"]
+
+- name: trigonometrische_identitaet
+  priority: 9
+  keywords_any: [trigonometrie, identitaet, sin, cos]
+  symbol: "sin^2(α) + cos^2(α)"
+  display: "sin^2(α) + cos^2(α) = 1"
+  latex: "\\sin^2(\\alpha) + \\cos^2(\\alpha) = 1"
+  examples: ["Trigonometrische Identität"]
+
+# Analysis
+- name: ableitung_potenz
+  priority: 10
+  keywords_any: [ableitung, potenz, x]
+  symbol: "f'(x)"
+  display: "f'(x) = nx^(n-1)"
+  latex: "f'(x) = nx^{n-1}"
+  examples: ["Ableitung einer Potenz"]
+
+- name: ableitung_sinus
+  priority: 10
+  keywords_any: [ableitung, sinus, sin]
+  symbol: "f'(x)"
+  display: "f'(x) = cos(x)"
+  latex: "f'(x) = \\cos(x)"
+  examples: ["Ableitung des Sinus"]
+
+- name: ableitung_cosinus
+  priority: 10
+  keywords_any: [ableitung, cosinus, cos]
+  symbol: "f'(x)"
+  display: "f'(x) = -sin(x)"
+  latex: "f'(x) = -\\sin(x)"
+  examples: ["Ableitung des Cosinus"]
+
+- name: integral_potenz
+  priority: 10
+  keywords_any: [integral, potenz, x]
+  symbol: "∫f(x)dx"
+  display: "∫x^n dx = (x^(n+1)) / (n+1) + C"
+  latex: "\\int x^n dx = \\frac{x^{n+1}}{n+1} + C"
+  examples: ["Integral einer Potenz"]
+
+- name: integral_sinus
+  priority: 10
+  keywords_any: [integral, sinus, sin]
+  symbol: "∫f(x)dx"
+  display: "∫sin(x) dx = -cos(x) + C"
+  latex: "\\int \\sin(x) dx = -\\cos(x) + C"
+  examples: ["Integral des Sinus"]
+
+- name: integral_cosinus
+  priority: 10
+  keywords_any: [integral, cosinus, cos]
+  symbol: "∫f(x)dx"
+  display: "∫cos(x) dx = sin(x) + C"
+  latex: "\\int \\cos(x) dx = \\sin(x) + C"
+  examples: ["Integral des Cosinus"]
+
+# Wahrscheinlichkeitsrechnung und Statistik
+- name: wahrscheinlichkeit
+  priority: 10
+  keywords_any: [wahrscheinlichkeit, ereignis, anzahl]
+  symbol: "P(A)"
+  display: "P(A) = Anzahl der günstigen Ergebnisse / Anzahl aller möglichen Ergebnisse"
+  latex: "P(A) = \\frac{\\text{Anzahl der günstigen Ergebnisse}}{\\text{Anzahl aller möglichen Ergebnisse}}"
+  examples: ["Wahrscheinlichkeit eines Ereignisses"]
+
+- name: erwartungswert
+  priority: 9
+  keywords_any: [erwartungswert, zufallsvariable, wahrscheinlichkeiten]
+  symbol: "E(X)"
+  display: "E(X) = Σ [xi * P(xi)]"
+  latex: "E(X) = \\sum [x_i * P(x_i)]"
+  examples: ["Erwartungswert einer Zufallsvariable"]
+
+- name: varianz
+  priority: 9
+  keywords_any: [varianz, zufallsvariable, erwartungswert]
+  symbol: "Var(X)"
+  display: "Var(X) = E[(X - E(X))^2]"
+  latex: "Var(X) = E[(X - E(X))^2]"
+  examples: ["Varianz einer Zufallsvariable"]
+
+- name: standardabweichung
+  priority: 9
+  keywords_any: [standardabweichung, varianz]
+  symbol: "σ"
+  display: "σ = √Var(X)"
+  latex: "\\sigma = \\sqrt{Var(X)}"
+  examples: ["Standardabweichung"]
